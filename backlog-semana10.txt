@@ -1,0 +1,14 @@
+Como ciudadano quiero registrar un reporte en la plataforma para dejar 
+evidencia de una situación en mi comunidad.
+
+Como coordinador quiero recibir una notificación en Telegram cuando se 
+registre un nuevo reporte para hacer seguimiento oportuno.
+
+Como miembro del equipo quiero consultar los reportes registrados para 
+analizar la información y tomar decisiones.
+
+Como administrador quiero organizar los reportes por estado 
+(pendiente, en proceso, resuelto) para mejorar el seguimiento.
+
+Como ciudadano quiero ver el estado de mi reporte para saber si 
+ha sido atendido.
